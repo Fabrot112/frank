@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Franklin Car Modification Company | FCMC</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+          },
+          colors: {
+            matte: '#111111',
+            silver: '#C0C0C0',
+            gold: '#D4AF37',
+            electric: '#007BFF',
+            darkgray: '#1A1A1A',
+            lightgray: '#F5F5F7'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Custom utility for glassmorphism */
+    .glass {
+      background: rgba(17, 17, 17, 0.85);
+      backdrop-filter: blur(10px);
+    }
+  </style>
+</head>
+<body class="bg-matte text-white font-sans antialiased overflow-x-hidden">
+
+  <header class="fixed top-0 w-full z-50 glass border-b border-white/10 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center space-x-2">
+        <svg class="w-8 h-8 text-gold fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M19 6H5c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-1 7h-2v2h-2v-2H10v2H8v-2H6v-2h2v-2h2v2h4v-2h2v2h2v2z"/>
+        </svg>
+        <span class="font-extrabold text-xl tracking-wider text-white">FCMC</span>
+      </a>
+
+      <nav class="hidden lg:flex space-x-8 text-xs font-semibold uppercase tracking-widest">
+        <a href="#home" class="text-white hover:text-gold transition-colors">Home</a>
+        <a href="#about" class="text-silver hover:text-gold transition-colors">About</a>
+        <a href="#services" class="text-silver hover:text-gold transition-colors">Services</a>
+        <a href="#gallery" class="text-silver hover:text-gold transition-colors">Gallery</a>
+        <a href="#packages" class="text-silver hover:text-gold transition-colors">Packages</a>
+        <a href="#investors" class="text-silver hover:text-gold transition-colors">Investors</a>
+        <a href="#contact" class="text-silver hover:text-gold transition-colors">Contact</a>
+      </nav>
+
+      <div class="hidden lg:block">
+        <a href="https://wa.me/254720072932?text=Hi%20FCMC,%20I%20want%20to%20book%20a%20consultation." target="_blank" class="px-5 py-2.5 border border-gold text-gold font-bold text-xs uppercase tracking-wider rounded hover:bg-gold hover:text-matte transition-all duration-300">
+          Book Consultation
+        </a>
+      </div>
+
+      <button id="menu-btn" class="lg:hidden text-white focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path id="burger-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-darkgray w-full border-t border-white/10 px-6 py-6 absolute top-20 left-0 space-y-4 shadow-xl">
+      <a href="#home" class="mobile-link block text-sm font-semibold tracking-wide uppercase text-white hover:text-gold">Home</a>
+      <a href="#about" class="mobile-link block text-sm font-semibold tracking-wide uppercase text-silver hover:text-gold">About</a>
+      <a href="#services" class="mobile-link block text-sm font-semibold tracking-wide uppercase text-silver hover:text-gold">Services</a>
+      <a href="#gallery" class="mobile-link block text-sm font-semibold tracking-wide uppercase text-silver hover:text-gold">Gallery</a>
+      <a href="#packages" class="mobile-link block text-sm font-semibold tracking-wide uppercase text-silver hover:text-gold">Packages</a>
+      <a href="#investors" class="mobile-link block text-sm font-semibold tracking-wide uppercase text-silver hover:text-gold">Investors</a>
+      <a href="#contact" class="mobile-link block text-sm font-semibold tracking-wide uppercase text-silver hover:text-gold">Contact</a>
+      <a href="https://wa.me/254720072932?text=Hi%20FCMC,%20I%20want%20to%20book%20a%20consultation." target="_blank" class="block text-center py-3 bg-gold text-matte font-bold rounded text-xs uppercase tracking-wider">Book Consultation</a>
+    </div>
+  </header>
+
+  <section id="home" class="relative h-screen flex items-center justify-center bg-black overflow-hidden pt-20">
+    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-45 mix-blend-luminosity"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-matte via-transparent to-black/70"></div>
+    
+    <div class="relative z-10 text-center max-w-4xl px-6">
+      <p class="text-gold text-xs font-bold tracking-[0.3em] uppercase mb-4 animate-pulse">The Pinnacle of Automotive Bespoke</p>
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight uppercase leading-none mb-6">
+        Franklin Car <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-silver via-white to-gold">Modification Co.</span>
+      </h1>
+      <p class="text-gray-400 text-sm md:text-lg max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+        We reshape production vehicles into elite elite masterpieces. Melding aggressive luxury design with track-tested aerodynamics. Engineered in Athi River.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+        <a href="#packages" class="w-full sm:w-auto px-8 py-4 bg-gold text-matte font-bold uppercase text-xs tracking-widest rounded shadow-lg hover:bg-yellow-500 transition-all transform hover:-translate-y-0.5">
+          Explore Packages
+        </a>
+        <a href="#gallery" class="w-full sm:w-auto px-8 py-4 border border-white text-white font-bold uppercase text-xs tracking-widest rounded hover:bg-white hover:text-matte transition-all transform hover:-translate-y-0.5">
+          View Masterpieces
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-24 bg-darkgray border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div class="space-y-6">
+        <div class="flex items-center space-x-2">
+          <span class="h-px w-8 bg-gold"></span>
+          <span class="text-gold text-xs font-bold tracking-widest uppercase">The Genesis of FCMC</span>
+        </div>
+        <h2 class="text-3xl md:text-4xl font-bold uppercase tracking-tight text-white">Elite Craftsmanship Meets Architectural Precision</h2>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Founded by Frankline Sitati, Franklin Car Modification Company (FCMC) answers the calling of discerning owners who refuse to blend in. We don't merely change parts; we rewrite the DNA of your vehicle. 
+        </p>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Operating out of our state-of-the-art facility in **Athi River, Kenya**, we serve as the epicenter for ultra-premium automotive restyling. We are strategically positioning ourselves for upcoming luxury tuning studios in **Nairobi** and **Mombasa** to meet the nation’s rising demand for high-tier customizations.
+        </p>
+        <div class="grid grid-cols-3 gap-6 pt-6 border-t border-white/10">
+          <div>
+            <p class="text-gold text-2xl font-extrabold">Athi River</p>
+            <p class="text-gray-500 text-xs uppercase tracking-wider mt-1">Current HQ Studio</p>
+          </div>
+          <div>
+            <p class="text-silver text-2xl font-extrabold">Nairobi</p>
+            <p class="text-gray-500 text-xs uppercase tracking-wider mt-1">Expansion Phase I</p>
+          </div>
+          <div>
+            <p class="text-silver text-2xl font-extrabold">Mombasa</p>
+            <p class="text-gray-500 text-xs uppercase tracking-wider mt-1">Expansion Phase II</p>
+          </div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-gold z-0"></div>
+        <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-silver z-0"></div>
+        <img src="https://images.unsplash.com/photo-1616422285623-13ff0162193c?q=80&w=1974&auto=format&fit=crop" alt="Engine Bay Custom Work" class="relative z-10 w-full h-[450px] object-cover grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl">
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="py-24 bg-matte">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-gold text-xs font-bold tracking-widest uppercase">Our Operational Capabilities</span>
+        <h2 class="text-3xl md:text-4xl font-bold uppercase mt-2">Bespoke Mod Engineering</h2>
+        <div class="h-1 w-12 bg-gold mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-darkgray p-8 border border-white/5 hover:border-gold/30 transition-all duration-300 group">
+          <div class="w-12 h-12 bg-matte flex items-center justify-center border border-white/10 group-hover:border-gold text-gold mb-6 transition-colors">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19.43 12.98c.04-.32.07-.64.07-.98s-.03-.66-.07-.98l2.11-1.65c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.3-.61-.22l-2.49 1c-.52-.4-1.08-.73-1.69-.98l-.38-2.65C14.46.21 14.25 0 14 0h-4c-.25 0-.46.21-.49.46l-.38 2.65c-.61.25-1.17.59-1.69.98l-2.49-1c-.23-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64l2.11 1.65c-.04.32-.07.65-.07.98s.03.66.07.98l-2.11 1.65c-.19.15-.24.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1c.52.4 1.08.73 1.69.98l.38 2.65c.03.25.24.46.49.46h4c.25 0 .46-.21.49-.46l.38-2.65c.61-.25 1.17-.59 1.69-.98l2.49 1c.23.09.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64l-2.11-1.65zM12 15.5c-1.93 0-3.5-1.57-3.5-3.5s1.57-3.5 3.5-3.5 3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold uppercase mb-3">Performance Re-Engineering</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">ECU Stage mappings, high-flow exhaust architecture, cold-air intake induction routing, and high-performance brake system arrays.</p>
+        </div>
+
+        <div class="bg-darkgray p-8 border border-white/5 hover:border-gold/30 transition-all duration-300 group">
+          <div class="w-12 h-12 bg-matte flex items-center justify-center border border-white/10 group-hover:border-gold text-gold mb-6 transition-colors">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.5 10.5l-2.25-3.15C20.8 6.7 20 6.2 19.15 6.2H14V4.5c0-.85-.65-1.5-1.5-1.5h-3C8.65 3 8 3.65 8 4.5V6.2H4.85c-.85 0-1.65.5-2.1 1.15L.5 10.5C.15 11 .05 11.5 0 12.1V18c0 1.1.9 2 2 2h2c0 1.65 1.35 3 3 3s3-1.35 3-3h4c0 1.65 1.35 3 3 3s3-1.35 3-3h2c1.1 0 2-.9 2-2v-5.9c-.05-.6-.15-1.1-.5-1.6zM7 21.5c-.85 0-1.5-.65-1.5-1.5s.65-1.5 1.5-1.5 1.5.65 1.5 1.5-.65 1.5-1.5 1.5zm10 0c-.85 0-1.5-.65-1.5-1.5s.65-1.5 1.5-1.5 1.5.65 1.5 1.5-.65 1.5-1.5 1.5z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold uppercase mb-3">Aerodynamic Sculpting</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">Custom widebody layout integration, dry carbon fiber elements, precision spoilers, aggressive diffusers, and ground-effect splitters.</p>
+        </div>
+
+        <div class="bg-darkgray p-8 border border-white/5 hover:border-gold/30 transition-all duration-300 group">
+          <div class="w-12 h-12 bg-matte flex items-center justify-center border border-white/10 group-hover:border-gold text-gold mb-6 transition-colors">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 12h-2v3c0 .55-.45 1-1 1h-3v2h3c1.65 0 3-1.35 3-3v-3zm-6-4V5c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v7c0 .55.45 1 1 1h9c.55 0 1-.45 1-1V8zm-2 3H4V6h7v5zm9-7h-6c-.55 0-1 .45-1 1v1h8V5c0-.55-.45-1-1-1z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold uppercase mb-3">Premium Styling Wraps</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">High-grade Avery/3M liquid metallics, ultra-matte blacks, multi-tone color shifting vinyl, and heavy-gauge Paint Protection Film (PPF).</p>
+        </div>
+
+        <div class="bg-darkgray p-8 border border-white/5 hover:border-gold/30 transition-all duration-300 group">
+          <div class="w-12 h-12 bg-matte flex items-center justify-center border border-white/10 group-hover:border-gold text-gold mb-6 transition-colors">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 18v3h3v-3H4zm0-5h3v3H4v-3zm0-5h3v3H4V8zm5 10h11v3H9v-3zm0-5h11v3H9v-3zm0-5h11v3H9V8z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold uppercase mb-3">Cabin Architecture</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">Full Alcantara re-trims, diamond-stitched Italian leather accents, genuine carbon or open-pore wood inserts, and ambient fiber optic systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="py-24 bg-lightgray text-matte">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12">
+        <div>
+          <span class="text-electric text-xs font-bold tracking-widest uppercase">The FCMC Vault</span>
+          <h2 class="text-3xl md:text-4xl font-extrabold uppercase mt-1 text-matte">Project Portfolio</h2>
+        </div>
+        
+        <div class="flex flex-wrap gap-2 mt-6 md:mt-0 text-xs font-bold uppercase tracking-wider">
+          <button onclick="filterGallery('all')" class="gallery-filter-btn active bg-matte text-white px-5 py-2.5 rounded transition-all">All Projects</button>
+          <button onclick="filterGallery('performance')" class="gallery-filter-btn bg-white text-matte px-5 py-2.5 rounded border border-gray-300 hover:bg-gray-100 transition-all">Performance</button>
+          <button onclick="filterGallery('wraps')" class="gallery-filter-btn bg-white text-matte px-5 py-2.5 rounded border border-gray-300 hover:bg-gray-100 transition-all">Wraps</button>
+          <button onclick="filterGallery('interiors')" class="gallery-filter-btn bg-white text-matte px-5 py-2.5 rounded border border-gray-300 hover:bg-gray-100 transition-all">Interiors</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="gallery-item performance overflow-hidden relative group bg-black shadow-lg">
+          <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=600&auto=format&fit=crop" alt="Matte Black Supercar" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+            <span class="text-gold text-xs font-bold uppercase tracking-widest">Stage 3 Track Pack</span>
+            <h4 class="text-lg font-bold uppercase">Athi River Spec-01</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item wraps overflow-hidden relative group bg-black shadow-lg">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=600&auto=format&fit=crop" alt="Silver Porsche Metallic Wrap" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+            <span class="text-gold text-xs font-bold uppercase tracking-widest">Satin Metallic Wrap</span>
+            <h4 class="text-lg font-bold uppercase">Liquid Silver Porsche</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item interiors overflow-hidden relative group bg-black shadow-lg">
+          <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?q=80&w=600&auto=format&fit=crop" alt="Premium Cabin Interior Carbon" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+            <span class="text-gold text-xs font-bold uppercase tracking-widest">Forged Carbon Retrofit</span>
+            <h4 class="text-lg font-bold uppercase">Executive Stealth Cockpit</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item performance overflow-hidden relative group bg-black shadow-lg">
+          <img src="https://images.unsplash.com/photo-1605558202076-16922c0a5b4c?q=80&w=600&auto=format&fit=crop" alt="Suspension Tuning SUV" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+            <span class="text-gold text-xs font-bold uppercase tracking-widest">Suspension Architecture</span>
+            <h4 class="text-lg font-bold uppercase">Widebody Performance SUV</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item wraps overflow-hidden relative group bg-black shadow-lg">
+          <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=600&auto=format&fit=crop" alt="Matte Gold Detail Wrap" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+            <span class="text-gold text-xs font-bold uppercase tracking-widest">Chrome De-Delete Accent</span>
+            <h4 class="text-lg font-bold uppercase">Gold Highlight AMG</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item interiors overflow-hidden relative group bg-black shadow-lg">
+          <img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f?q=80&w=600&auto=format&fit=crop" alt="Alcantara steering" class="w-full h-80 object-cover transform group-hover:scale-105 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+            <span class="text-gold text-xs font-bold uppercase tracking-widest">Bespoke Stitching</span>
+            <h4 class="text-lg font-bold uppercase">Alcantara Custom Helm</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages" class="py-24 bg-matte border-t border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-gold text-xs font-bold tracking-widest uppercase">Pre-Engineered Tiers</span>
+        <h2 class="text-3xl md:text-4xl font-bold uppercase mt-2">Modification Frameworks</h2>
+        <div class="h-1 w-12 bg-gold mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        <div class="bg-darkgray p-8 border border-white/5 flex flex-col justify-between rounded-sm">
+          <div>
+            <h3 class="text-xl font-bold text-silver uppercase tracking-wider mb-2">Vanguard Tier</h3>
+            <p class="text-gray-500 text-xs mb-6">Visual Restyling Focus</p>
+            <div class="h-px w-full bg-white/10 mb-6"></div>
+            <ul class="space-y-4 text-xs text-gray-400">
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Premium 3M Single-Tone Full Body Wrap</li>
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Full Chrome-Delete Badging Array</li>
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Stage 1 Paint Correction Coating</li>
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Subtle Window Tinting Profiling</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/254720072932?text=Hi%20FCMC,%20I'm%20interested%20in%20inquiring%20about%20the%20Vanguard%20Tier%20Package." target="_blank" class="block text-center mt-8 py-3 border border-white/20 text-white hover:border-gold hover:text-gold font-bold text-xs uppercase tracking-widest transition-colors">
+            Inquire Package
+          </a>
+        </div>
+
+        <div class="bg-darkgray p-8 border-2 border-gold flex flex-col justify-between rounded-sm relative transform lg:-translate-y-2 shadow-2xl">
+          <div class="absolute -top-3.5 left-1/2 transform -translate-x-1/2 bg-gold text-matte font-extrabold text-[10px] tracking-widest uppercase px-4 py-1 rounded">
+            Highly Requested
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-gold uppercase tracking-wider mb-2">Apex Stealth Tier</h3>
+            <p class="text-gray-400 text-xs mb-6">Aerodynamic & Performance Tuning</p>
+            <div class="h-px w-full bg-white/10 mb-6"></div>
+            <ul class="space-y-4 text-xs text-gray-300">
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Avery Dennison Matte/Satin Finish Build</li>
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Engine ECU Stage 2 Precision Remap</li>
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Bespoke Valved Exhaust Infrastructure</li>
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Real Dry-Carbon Mirror & Spoiler Deployment</li>
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Lowering Springs Suspension Optimization</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/254720072932?text=Hi%20FCMC,%20I'm%20interested%20in%20inquiring%20about%20the%20Apex%20Stealth%20Tier%20Package." target="_blank" class="block text-center mt-8 py-3 bg-gold text-matte font-bold text-xs uppercase tracking-widest hover:bg-yellow-500 transition-colors">
+            Inquire Package
+          </a>
+        </div>
+
+        <div class="bg-darkgray p-8 border border-white/5 flex flex-col justify-between rounded-sm">
+          <div>
+            <h3 class="text-xl font-bold text-silver uppercase tracking-wider mb-2">Icon Track Tier</h3>
+            <p class="text-gray-500 text-xs mb-6">Complete Motorsport Overhaul</p>
+            <div class="h-px w-full bg-white/10 mb-6"></div>
+            <ul class="space-y-4 text-xs text-gray-400">
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Track Widebody Panel Sculpting Execution</li>
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Stage 3 Engine Overhaul / Custom Downpipes</li>
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Premium Heavy-Duty Coilover Suspensions</li>
+              <li class="flex items-center"><svg class="w-4 h-4 text-gold mr-2 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Master-Grade Alcantara Cabin Resculpting</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/254720072932?text=Hi%20FCMC,%20I'm%20interested%20in%20inquiring%20about%20the%20Icon%20Track%20Tier%20Package." target="_blank" class="block text-center mt-8 py-3 border border-white/20 text-white hover:border-gold hover:text-gold font-bold text-xs uppercase tracking-widest transition-colors">
+            Inquire Package
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="investors" class="py-24 bg-darkgray">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <span class="text-gold text-xs font-bold tracking-widest uppercase">Scalability Framework</span>
+      <h2 class="text-3xl md:text-4xl font-bold uppercase mt-2 text-white">Investor Relations</h2>
+      <div class="h-1 w-12 bg-gold mx-auto mt-4 mb-8"></div>
+      
+      <p class="text-gray-400 text-sm md:text-base max-w-3xl mx-auto mb-12 leading-relaxed">
+        FCMC is executing structural expansion matrices to extend premium custom automotive styling from our primary Athi River base directly into dedicated retail studios across **Nairobi** and **Mombasa**. We offer high-yield strategic investment vehicles tailored for venture equity.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto mb-12 text-left">
+        <div class="p-6 bg-matte border border-white/5 rounded">
+          <h4 class="text-gold font-bold uppercase text-xs tracking-wider mb-2">Request Pitch-Deck Docs</h4>
+          <p class="text-gray-500 text-xs">Access asset allocations, financial roadmaps, and phase projections.</p>
+        </div>
+        <div class="p-6 bg-matte border border-white/5 rounded">
+          <h4 class="text-silver font-bold uppercase text-xs tracking-wider mb-2">Equity Allocations</h4>
+          <p class="text-gray-500 text-xs">Direct strategic placements mapped directly against expansion centers.</p>
+        </div>
+      </div>
+
+      <a href="mailto:sitatifrankline@gmail.com?subject=FCMC%20Investment%20Inquiry" class="inline-flex items-center px-6 py-3 bg-white text-matte text-xs font-bold uppercase tracking-wider rounded hover:bg-silver transition-colors">
+        <svg class="w-4 h-4 mr-2 fill-current" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        Contact Investor Desk
+      </a>
+    </div>
+  </section>
+
+  <section id="contact" class="py-24 bg-matte border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16">
+      
+      <div class="space-y-8">
+        <div>
+          <span class="text-gold text-xs font-bold tracking-widest uppercase">Inquiries Desk</span>
+          <h2 class="text-3xl md:text-4xl font-bold uppercase mt-1">Initialize Your Project</h2>
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Ready to alter the baseline configuration of your automotive asset? Reach out via the operational communication points below or use the form to dispatch an immediate encrypted inquiry array to our Athi River office.
+        </p>
+
+        <div class="space-y-4 text-xs font-medium uppercase tracking-wider text-silver">
+          <div class="flex items-center space-x-3">
+            <svg class="w-5 h-5 text-gold fill-current" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <span>Athi River Base, Kenya (Expansion Pending: Nairobi / Mombasa)</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <svg class="w-5 h-5 text-gold fill-current" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <a href="mailto:sitatifrankline@gmail.com" class="hover:text-gold transition-colors">sitatifrankline@gmail.com</a>
+          </div>
+          <div class="flex items-center space-x-3">
+            <svg class="w-5 h-5 text-gold fill-current" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <a href="tel:+254720072932" class="hover:text-gold transition-colors">+254 720 072 932</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-darkgray p-8 border border-white/5 shadow-xl rounded-sm">
+        <form onsubmit="submitForm(event)" class="space-y-6">
+          <div>
+            <label class="block text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-2">Owner Full Name</label>
+            <input type="text" id="form-name" required class="w-full bg-matte border border-white/10 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold transition-colors">
+          </div>
+          <div>
+            <label class="block text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-2">Automotive Make & Model</label>
+            <input type="text" id="form-car" required placeholder="e.g., Mercedes C-Class W205" class="w-full bg-matte border border-white/10 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold transition-colors">
+          </div>
+          <div>
+            <label class="block text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-2">Primary Modification Requirement</label>
+            <textarea id="form-msg" required rows="4" placeholder="Describe the customization upgrades requested..." class="w-full bg-matte border border-white/10 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold transition-colors"></textarea>
+          </div>
+          <button type="submit" class="w-full py-4 bg-gold text-matte font-bold uppercase text-xs tracking-widest hover:bg-yellow-500 transition-colors">
+            Dispatch Form Array
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="py-8 bg-black text-center text-xs text-gray-600 border-t border-white/5">
+    <p>&copy; 2026 Franklin Car Modification Company (FCMC). All Engineering Rights Reserved.</p>
+  </footer>
+
+  <a href="https://wa.me/254720072932?text=Hello%20FCMC,%20I%20would%20like%20to%20inquire%20about%20your%20custom%20modification%20services." 
+     target="_blank"
+     aria-label="Chat on WhatsApp"
+     class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition-all hover:scale-110 z-50 animate-bounce">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.12.553 4.148 1.583 5.96L.145 23.36l5.518-1.446c1.748.956 3.714 1.464 5.768 1.464 6.646 0 12.031-5.385 12.031-12.031S18.677 0 12.031 0zm3.896 17.15c-.171.482-.99.932-1.428 1.011-.383.07-1.127.19-3.23-.681-2.545-1.054-4.186-3.64-4.316-3.814-.13-.173-1.03-1.373-1.03-2.617 0-1.244.652-1.855.885-2.1.206-.217.61-.31.96-.31.114 0 .216.005.305.014.24.024.364.06.52.434.195.467.666 1.626.726 1.748.06.122.13.29.026.498-.103.208-.158.34-.316.526-.158.187-.333.407-.478.552-.158.158-.328.332-.143.65.185.318.823 1.36 1.77 2.203 1.226 1.09 2.247 1.427 2.57 1.582.324.155.516.134.712-.087.195-.221.844-1.004 1.066-1.348.221-.345.442-.288.742-.175.3.114 1.91.902 2.234 1.063.324.16.541.24.62.373.078.134.078.775-.093 1.258z"/>
+    </svg>
+  </a>
+
+  <script>
+    // 1. Mobile Menu Toggling Realization
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const burgerIcon = document.getElementById('burger-icon');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      if (mobileMenu.classList.contains('hidden')) {
+        burgerIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+      } else {
+        burgerIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+      }
+    });
+
+    // Close menu when a link is tapped
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        burgerIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+      });
+    });
+
+    // 2. Interactive Portfolio Filter Logic
+    function filterGallery(category) {
+      // Manage active filter state button graphics
+      const buttons = document.querySelectorAll('.gallery-filter-btn');
+      buttons.forEach(btn => {
+        btn.classList.remove('bg-matte', 'text-white');
+        btn.classList.add('bg-white', 'text-matte', 'border', 'border-gray-300');
+      });
+
+      // Target current active click mapping
+      const activeBtn = event.currentTarget;
+      activeBtn.classList.remove('bg-white', 'text-matte', 'border', 'border-gray-300');
+      activeBtn.classList.add('bg-matte', 'text-white');
+
+      // Filter element display configurations
+      const items = document.querySelectorAll('.gallery-item');
+      items.forEach(item => {
+        if (category === 'all' || item.classList.contains(category)) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    // 3. Dynamic Contact Form Formatter -> WhatsApp Dispatch Redirect
+    function submitForm(event) {
+      event.preventDefault();
+      
+      const name = document.getElementById('form-name').value;
+      const car = document.getElementById('form-car').value;
+      const msg = document.getElementById('form-msg').value;
+
+      // URL Encoding properties
+      const whatsappText = `Hi FCMC, I'm filling out the configuration form.%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Vehicle Asset:* ${encodeURIComponent(car)}%0A*Requirements:* ${encodeURIComponent(msg)}`;
+      
+      // Fire execution vector out to live mobile layout or web client
+      window.open(`https://wa.me/254720072932?text=${whatsappText}`, '_blank');
+    }
+
+    // 4. Elegant Header Transformation on Scroll
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('header');
+      if (window.scrollY > 50) {
+        header.classList.add('py-2', 'shadow-2xl', 'bg-black');
+      } else {
+        header.classList.remove('py-2', 'shadow-2xl', 'bg-black');
+      }
+    });
+  </script>
+</body>
+</html>
